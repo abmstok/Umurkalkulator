@@ -1,0 +1,5 @@
+{
+  "name": "Kalkulator Umur Canggih",
+  "description": "A powerful age calculator that provides detailed insights into your age, time until your next birthday, your zodiac sign, and fun historical facts about your birth date, powered by Gemini.",
+  "requestFramePermissions": []
+}
